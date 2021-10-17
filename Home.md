@@ -1,1 +1,1 @@
-Welcome to the cok-companion wiki!
+1. [Introduction](https://github.com/SeladangHijau-Mini-Projects/cok-companion/wiki/Introduction)
