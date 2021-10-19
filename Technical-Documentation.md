@@ -23,8 +23,7 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
     "hp": {
         "minimumPoint": 1,
         "maximumPoint": 25,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -123,14 +122,13 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
             {
                 "point": 25,
                 "value": 25
-            },
+            }
         ]
     },
     "attack": {
         "minimumPoint": 1,
         "maximumPoint": 10,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -170,13 +168,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 10,
                 "value": 10
             }
-        ],
+        ]
     },
     "heal": {
         "minimumPoint": 1,
         "maximumPoint": 10,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -216,13 +213,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 10,
                 "value": 10
             }
-        ],
+        ]
     },
     "range": {
         "minimumPoint": 1,
         "maximumPoint": 10,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -267,8 +263,7 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
     "playerMove": {
         "minimumPoint": 1,
         "maximumPoint": 10,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -308,13 +303,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 10,
                 "value": 5
             }
-        ],
+        ]
     },
     "luck": {
         "minimumPoint": 0,
         "maximumPoint": 10,
-        "progression": [
-            {
+        "progression": [{
                 "point": 0,
                 "value": 0
             },
@@ -358,13 +352,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 10,
                 "value": 5
             }
-        ],
+        ]
     },
     "workerMove": {
         "minimumPoint": 1,
         "maximumPoint": 5,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -384,13 +377,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 5,
                 "value": 5
             }
-        ],
+        ]
     },
     "gather": {
         "minimumPoint": 1,
         "maximumPoint": 5,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -410,13 +402,12 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 5,
                 "value": 5
             }
-        ],
+        ]
     },
     "scavenge": {
         "minimumPoint": 1,
         "maximumPoint": 5,
-        "progression": [
-            {
+        "progression": [{
                 "point": 1,
                 "value": 1
             },
@@ -436,7 +427,7 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
                 "point": 5,
                 "value": 5
             }
-        ],
+        ]
     }
 }
 ```
