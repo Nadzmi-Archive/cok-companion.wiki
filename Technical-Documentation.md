@@ -2,7 +2,7 @@
 https://dbdiagram.io/d/616bf7fa940c4c4eec990648
 
 # Config
-## Default Stat Config (`default-stat`)
+## `default-stat`
 ```json
 {
     "hp": 4,
@@ -17,7 +17,7 @@ https://dbdiagram.io/d/616bf7fa940c4c4eec990648
 }
 ```
 
-## Stat Progression Config (`stat-progression`)
+## `stat-progression`
 ```json
 {
     "hp": {
