@@ -17,6 +17,4 @@
 
 # v0.5
 1. Dice throwing functionality
-
-# v0.6
-1. Card draw functionality
+2. Card draw functionality
