@@ -10,10 +10,12 @@
 2. User able to manually record the resources from player's detail page.
 
 ### User Flow
+1. Create new player
+2. Go to `Player Detail` > `Worker`
+3. Set resource number in `Worker Resource` popup
+4. In `Player Summary`, worker icon will show `Full` tag once worker is carrying 6 items.
 
 ### Technical Flow
-
-### ERD
 
 ## Old barn resource management
 ### Objective
@@ -23,8 +25,6 @@
 ### User Flow
 
 ### Technical Flow
-
-### ERD
 
 ## Other enhancement or bug fixes
 1. Refactor the usage of stat config.
