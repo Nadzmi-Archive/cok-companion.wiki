@@ -1,5 +1,95 @@
-# ERD
-https://dbdiagram.io/d/616bf7fa940c4c4eec990648
+## Character Collection
+```json
+{
+   "id": "...",
+   "name": "...",
+   "imagePath": "..."
+}
+```
+
+## Stat Config Collection
+```json
+    {
+        "id": "...",
+        "code": "...",
+        "minimumPoint": 1,
+        "maximumPoint": 10,
+        "progressionList": [
+            {
+                "point": 1,
+                "value": 1
+            }
+        ]
+    }
+```
+
+## Worker Collection
+```json
+ {
+     "id": "...",
+     "code": "...",
+     "imagePath": "..."
+ }
+```
+
+## Resource Collection
+```json
+    {
+        "id": "...",
+        "code": "...",
+        "imagePath": "..."
+    }
+```
+
+## Player Collection
+```json
+    {
+        "id": "...",
+        "character": {
+            "id": "...",
+            "name": "...",
+            "imagePath": "..."
+        },
+        "playerStatList": [
+            {
+                "id": "...",
+                "code": "...",
+                "point": 1,
+                "value": 1
+            }
+        ],
+        "workerStatList": [
+            {
+                "id": "...",
+                "code": "...",
+                "point": 1,
+                "value": 1
+            }
+        ],
+        "workerList": [
+            {
+                "id": "...",
+                "code": "...",
+                "imagePath": "...",
+                "resourceList": [
+                    {
+                        "id": "...",
+                        "code": "...",
+                        "value": 0,
+                        "imagePath": "..."
+                    }
+                ]
+            }
+        ]
+    }
+```
+
+
+
+
+
+
+
 
 # Config
 ## `default-stat`
