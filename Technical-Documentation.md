@@ -28,6 +28,7 @@
 {
    "id": "...",
    "code": "...",
+   "color": "...",
    "imagePath": "..."
 }
 ```
@@ -70,6 +71,7 @@
       {
          "id": "...",
          "code": "...",
+         "color": "...",
          "imagePath": "...",
          "resourceList": [
             {
