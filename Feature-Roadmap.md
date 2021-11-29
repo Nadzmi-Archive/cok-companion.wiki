@@ -15,8 +15,8 @@
 1. Character skill management (automate stat change)
 2. Character skill tree management
 
-# v1.1
+# v0.5
 1. Dice throwing functionality
 
-# v1.2
+# v0.6
 1. Card draw functionality
