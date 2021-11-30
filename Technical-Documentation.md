@@ -1,4 +1,4 @@
-## ERD Schema
+# ERD Schema
 ### Character Collection
 ```json
 {
@@ -90,7 +90,7 @@
 
 
 
-## Default Data Seed
+# Default Data Seed
 ### Character collection
 ```json
 [
