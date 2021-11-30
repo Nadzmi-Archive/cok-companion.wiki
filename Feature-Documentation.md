@@ -10,12 +10,29 @@
 2. User able to manually record the resources from player's detail page.
 
 ### User Flow
+#### Happy Flow
 1. Create new player
 2. Go to `Player Detail` > `Worker`
-3. Set resource number in `Worker Resource` popup
-4. In `Player Summary`, worker icon will show `Full` tag once worker is carrying 6 items.
+3. Upon clicking `Worker`row, it will expand to show list of resource icon.
+4. Upon clicking resource icon, it will add to that specific worker resource pool (up to 6 resources).
+
+#### Mockup
+- Worker Resource Flow: https://www.figma.com/file/ws9WLCVgyoKp0AQmdMpRDq/Worker-Resource-Flow?node-id=0%3A1
+- Old Barn Flow: `TBD`
+
 
 ### Technical Flow
+#### Services
+- Worker Service: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#worker-service
+- Resource Service: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#resource-service
+
+#### DB Changes
+- Worker Collection: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#worker-collection
+- Worker Seed: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#worker-collection-1
+- Resource Collection: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#resource-collection
+- Resource Seed: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#resource-collection-1
+- Player Collection Changes: https://github.com/Nadzmi-Mini-Project/cok-companion/wiki/Technical-Documentation#player-collection
+
 
 ## Old barn resource management
 ### Objective
