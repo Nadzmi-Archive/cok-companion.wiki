@@ -1,3 +1,16 @@
+# Services
+## Resource Service
+    - getById(id: string): ResourceModel
+    - getByCode(code: string): ResourceModel
+    - getByWorkerId(workerId: string): List<ResourceModel>
+
+## Worker Service:
+    - getById(id: string): WorkerModel
+    - getByCode(code: WorkerCodeEnum): WorkerModel
+    - getByColor(color: WorkerColorEnum): List<WorkerModel>
+
+
+
 # ERD Schema
 ### Character Collection
 ```json
