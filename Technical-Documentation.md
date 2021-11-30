@@ -1,18 +1,18 @@
 ## ERD Schema
 ### Character Collection
-```jsonc
+```json
 {
-   "id": "...", // tyets
-   "name": "...",
-   "imagePath": "..."
+   "id": "1",
+   "name": "Character Name",
+   "imagePath": "/path/to/image.png"
 }
 ```
 
 ### Stat Config Collection
 ```json
 {
-   "id": "...",
-   "code": "...",
+   "id": "1",
+   "code": "stat-code",
    "minimumPoint": 1,
    "maximumPoint": 10,
    "progression": [
@@ -27,59 +27,59 @@
 ### Worker Collection
 ```json
 {
-   "id": "...",
-   "code": "...",
-   "color": "...",
-   "imagePath": "..."
+   "id": "1",
+   "code": "green-1",
+   "color": "green",
+   "imagePath": "/path/to/icon.png"
 }
 ```
 
 ### Resource Collection
 ```json
 {
-   "id": "...",
-   "code": "...",
-   "imagePath": "..."
+   "id": "1",
+   "code": "wood",
+   "imagePath": "/path/to/icon.png"
 }
 ```
 
 ### Player Collection
 ```json
 {
-   "id": "...",
+   "id": "1",
    "character": {
-      "id": "...",
-      "name": "...",
-      "imagePath": "..."
+      "id": "1",
+      "name": "Character Name",
+      "imagePath": "/path/to/image.png"
    },
    "playerStatList": [
       {
-         "id": "...",
-         "code": "...",
+         "id": "1",
+         "code": "stat-code",
          "point": 1,
          "value": 1
       }
    ],
    "workerStatList": [
       {
-         "id": "...",
-         "code": "...",
+         "id": "1",
+         "code": "stat-code",
          "point": 1,
          "value": 1
       }
    ],
    "workerList": [
       {
-         "id": "...",
-         "code": "...",
-         "color": "...",
-         "imagePath": "...",
+         "id": "1",
+         "code": "green-1",
+         "color": "green",
+         "imagePath": "/path/to/icon.png",
          "resourceList": [
             {
-               "id": "...",
-               "code": "...",
+               "id": "1",
+               "code": "wood",
                "value": 0,
-               "imagePath": "..."
+               "imagePath": "/path/to/icon.png"
             }
          ]
       }
