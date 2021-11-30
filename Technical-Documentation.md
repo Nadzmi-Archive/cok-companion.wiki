@@ -125,3 +125,88 @@
     }
 ]
 ```
+
+### Worker Collection
+```json
+[
+    {
+        "id": "1",
+        "code": "green-1",
+        "color": "green",
+        "imagePath": "asset/icon/worker/green-1.png"
+    },
+    {
+        "id": "2",
+        "code": "green-2",
+        "color": "green",
+        "imagePath": "asset/icon/worker/green-2.png"
+    },
+    {
+        "id": "3",
+        "code": "purple-1",
+        "color": "purple",
+        "imagePath": "asset/icon/worker/purple-1.png"
+    },
+    {
+        "id": "4",
+        "code": "purple-1",
+        "color": "purple",
+        "imagePath": "asset/icon/worker/purple-2.png"
+    },
+    {
+        "id": "5",
+        "code": "grey-1",
+        "color": "grey",
+        "imagePath": "asset/icon/worker/grey-1.png"
+    },
+    {
+        "id": "6",
+        "code": "grey-1",
+        "color": "grey",
+        "imagePath": "asset/icon/worker/grey-2.png"
+    },
+    {
+        "id": "7",
+        "code": "yellow-1",
+        "color": "yellow",
+        "imagePath": "asset/icon/worker/yellow-1.png"
+    },
+    {
+        "id": "8",
+        "code": "yellow-1",
+        "color": "yellow",
+        "imagePath": "asset/icon/worker/yellow-2.png"
+    }
+]
+```
+
+### Resource Collection
+```json
+[
+    {
+        "id": "1",
+        "code": "wood",
+        "imagePath": "/path/to/icon.png"
+    },
+    {
+        "id": "2",
+        "code": "ore",
+        "imagePath": "/path/to/icon.png"
+    },
+    {
+        "id": "3",
+        "code": "fish",
+        "imagePath": "/path/to/icon.png"
+    },
+    {
+        "id": "4",
+        "code": "linen",
+        "imagePath": "/path/to/icon.png"
+    },
+    {
+        "id": "5",
+        "code": "part",
+        "imagePath": "/path/to/icon.png"
+    }
+]
+```
