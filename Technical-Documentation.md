@@ -92,6 +92,42 @@
 
 
 
+## Default Data Seed
+### Character collection
+```json
+[
+    {
+        "id": "1",
+        "name": "Brutius the Broken",
+        "imagePath": "asset/image/character/brutius-the-broken.png"
+    },
+    {
+        "id": "2",
+        "name": "Calamis Earthshaker",
+        "imagePath": "asset/image/character/calamis-earthshaker.png"
+    },
+    {
+        "id": "3",
+        "name": "Sesharra",
+        "imagePath": "asset/image/character/sesharra.png"
+    },
+    {
+        "id": "4",
+        "name": "Thralir Hillfeet",
+        "imagePath": "asset/image/character/thralir-hillfeet.png"
+    },
+    {
+        "id": "5",
+        "name": "T'lorra The Blessed",
+        "imagePath": "asset/image/character/tlorra-the-blessed.png"
+    },
+    {
+        "id": "6",
+        "name": "Viliria Ellion",
+        "imagePath": "asset/image/character/vyliria-ellion.png"
+    }
+]
+```
 
 ### `default-stat` Config
 ```json
