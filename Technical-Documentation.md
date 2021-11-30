@@ -2,12 +2,12 @@
 ## Resource Service
 - getById(id: string): ResourceModel
 - getByCode(code: string): ResourceModel
-- getByWorkerId(workerId: string): List<ResourceModel>
+- getByWorkerId(workerId: string): ResourceModel[]
 
 ## Worker Service:
 - getById(id: string): WorkerModel
 - getByCode(code: WorkerCodeEnum): WorkerModel
-- getByColor(color: WorkerColorEnum): List<WorkerModel>
+- getByColor(color: WorkerColorEnum): WorkerModel[]
 
 
 
