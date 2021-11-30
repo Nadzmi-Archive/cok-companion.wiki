@@ -1,4 +1,5 @@
-## Character Collection
+## ERD Schema
+### Character Collection
 ```json
 {
    "id": "...",
@@ -7,7 +8,7 @@
 }
 ```
 
-## Stat Config Collection
+### Stat Config Collection
 ```json
 {
    "id": "...",
@@ -23,7 +24,7 @@
 }
 ```
 
-## Worker Collection
+### Worker Collection
 ```json
 {
    "id": "...",
@@ -33,7 +34,7 @@
 }
 ```
 
-## Resource Collection
+### Resource Collection
 ```json
 {
    "id": "...",
@@ -42,7 +43,7 @@
 }
 ```
 
-## Player Collection
+### Player Collection
 ```json
 {
    "id": "...",
@@ -92,9 +93,7 @@
 
 
 
-
-# Config
-## `default-stat`
+### `default-stat` Config
 ```json
 {
     "hp": 4,
@@ -109,7 +108,7 @@
 }
 ```
 
-## `stat-progression`
+### `stat-progression` Config
 ```json
 {
     "hp": {
