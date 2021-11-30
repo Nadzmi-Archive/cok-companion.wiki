@@ -39,6 +39,7 @@
 {
    "id": "1",
    "code": "wood",
+   "name": "Wood",
    "imagePath": "/path/to/icon.png"
 }
 ```
@@ -186,27 +187,32 @@
     {
         "id": "1",
         "code": "wood",
-        "imagePath": "/path/to/icon.png"
+        "name": "Wood",
+        "imagePath": "asset/icon/resource/wood.png"
     },
     {
         "id": "2",
         "code": "ore",
-        "imagePath": "/path/to/icon.png"
+        "name": "Ore",
+        "imagePath": "asset/icon/resource/ore.png"
     },
     {
         "id": "3",
         "code": "fish",
-        "imagePath": "/path/to/icon.png"
+        "name": "Fish",
+        "imagePath": "asset/icon/resource/fish.png"
     },
     {
         "id": "4",
         "code": "linen",
-        "imagePath": "/path/to/icon.png"
+        "name": "Linen",
+        "imagePath": "asset/icon/resource/linen.png"
     },
     {
         "id": "5",
         "code": "part",
-        "imagePath": "/path/to/icon.png"
+        "name": "Item Part",
+        "imagePath": "asset/icon/resource/part.png"
     }
 ]
 ```
