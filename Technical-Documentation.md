@@ -2,7 +2,7 @@
 ### Character Collection
 ```jsonc
 {
-   "id": "...",
+   "id": "...", // tyets
    "name": "...",
    "imagePath": "..."
 }
