@@ -1,6 +1,6 @@
 ## ERD Schema
 ### Character Collection
-```json
+```jsonc
 {
    "id": "...",
    "name": "...",
