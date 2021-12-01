@@ -7,22 +7,6 @@
 }
 ```
 
-# Stat Config Collection (`TBD`)
-```json
-{
-   "id": "1",
-   "code": "stat-code",
-   "minimumPoint": 1,
-   "maximumPoint": 10,
-   "progression": [
-      {
-         "point": 1,
-         "value": 1
-      }
-   ]
-}
-```
-
 # Worker Collection
 ```json
 {
@@ -100,4 +84,20 @@
         ]
     }
 ]
+```
+
+# Stat Config Collection (`TBD`)
+```json
+{
+   "id": "1",
+   "code": "stat-code",
+   "minimumPoint": 1,
+   "maximumPoint": 10,
+   "progression": [
+      {
+         "point": 1,
+         "value": 1
+      }
+   ]
+}
 ```
