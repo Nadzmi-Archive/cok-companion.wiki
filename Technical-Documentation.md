@@ -1,13 +1,31 @@
 # Services
+## Session Service
+- resetSession(): void
+- getCurrentSession(): SessionModel
+
+## Player Service
+- getAll(): PlayerModel[]
+- getById(id: string): PlayerModel
+- createPlayer(model: CreatePlayerModel): PlayerModel
+- updatePlayer(id: string, model: PlayerModel): PlayerModel
+- updatePlayerStat(id: string, statCode: StatCodeEnum, statPoint: int): PlayerModel
+- updateWorkerStat(id: string, statCode: StatCodeEnum, statPoint: int): PlayerModel
+
 ## Resource Service
+- getAll(): ResourceModel[]
 - getById(id: string): ResourceModel
 - getByCode(code: string): ResourceModel
 - getByWorkerId(workerId: string): ResourceModel[]
 
 ## Worker Service:
+- getAll(): WorkerModel[]
 - getById(id: string): WorkerModel
 - getByCode(code: WorkerCodeEnum): WorkerModel
 - getByColor(color: WorkerColorEnum): WorkerModel[]
+
+## Character Service
+- getAll(): CharacterModel[]
+- getById(id: string): CharacterModel
 
 
 
@@ -21,7 +39,7 @@
 }
 ```
 
-### Stat Config Collection
+### Stat Config Collection (`TBD`)
 ```json
 {
    "id": "1",
@@ -57,53 +75,78 @@
 }
 ```
 
-### Player Collection
+### Session Collection
 ```json
-{
-   "id": "1",
-   "character": {
-      "id": "1",
-      "name": "Character Name",
-      "imagePath": "/path/to/image.png"
-   },
-   "playerStatList": [
-      {
-         "id": "1",
-         "code": "stat-code",
-         "point": 1,
-         "value": 1
-      }
-   ],
-   "workerStatList": [
-      {
-         "id": "1",
-         "code": "stat-code",
-         "point": 1,
-         "value": 1
-      }
-   ],
-   "workerList": [
-      {
-         "id": "1",
-         "code": "green-1",
-         "color": "green",
-         "imagePath": "/path/to/icon.png",
-         "resourceList": [
+[
+    {
+        "oldBarn": [
             {
-               "id": "1",
-               "code": "wood",
-               "value": 0,
-               "imagePath": "/path/to/icon.png"
+                "id": "1",
+                "code": "wood",
+                "name": "Wood",
+                "imagePath": "/path/to/icon.png",
+                "value": 0
             }
-         ]
-      }
-   ]
-}
+        ],
+        "playerList": [
+            {
+                "id": "1",
+                "character": {
+                    "id": "1",
+                    "name": "Character Name",
+                    "imagePath": "/path/to/image.png"
+                },
+                "playerStatList": [
+                    {
+                        "id": "1",
+                        "code": "stat-code",
+                        "point": 1,
+                        "value": 1
+                    }
+                ],
+                "workerStatList": [
+                    {
+                        "id": "1",
+                        "code": "stat-code",
+                        "point": 1,
+                        "value": 1
+                    }
+                ],
+                "workerList": [
+                    {
+                        "id": "1",
+                        "code": "green-1",
+                        "color": "green",
+                        "imagePath": "/path/to/icon.png",
+                        "resourceList": [
+                            {
+                                "id": "1",
+                                "code": "wood",
+                                "value": 0,
+                                "imagePath": "/path/to/icon.png"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
 ```
 
 
 
 # Default Data Seed
+### Session collection
+```json
+[
+    {
+        "oldBarn": [],
+        "playerList": []
+    }
+]
+```
+
 ### Character collection
 ```json
 [
