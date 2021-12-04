@@ -6,8 +6,7 @@
 ## Player Service
 - getAll(): PlayerModel[]
 - getById(id: string): PlayerModel
-- createPlayer(model: CreatePlayerModel): PlayerModel
-- updatePlayer(id: string, model: PlayerModel): PlayerModel
+- create(model: CreatePlayerModel): PlayerModel
 - updatePlayerStat(id: string, statCode: StatCodeEnum, statPoint: int): PlayerModel
 - updateWorkerStat(id: string, statCode: StatCodeEnum, statPoint: int): PlayerModel
 
