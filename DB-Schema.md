@@ -14,7 +14,7 @@
    "id": "1",
    "code": "green-1",
    "color": "green",
-   "imagePath": "/path/to/icon.png"
+   "imagePath": "/path/to/icon.png",
 }
 ```
 
