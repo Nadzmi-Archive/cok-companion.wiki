@@ -107,7 +107,13 @@
 ```json
 [
     {
-        "oldBarn": [],
+        "oldBarn": {
+            "wood": 0,
+            "ore": 0,
+            "fish": 0,
+            "linen": 0,
+            "part": 0
+        },
         "playerList": []
     }
 ]
