@@ -32,15 +32,13 @@
 ```json
 [
     {
-        "oldBarn": [
-            {
-                "id": "1",
-                "code": "wood",
-                "name": "Wood",
-                "imagePath": "/path/to/icon.png",
-                "value": 0
-            }
-        ],
+        "oldBarn": {
+            "wood": 0,
+            "ore": 0,
+            "fish": 0,
+            "linen": 0,
+            "part": 0
+        },
         "playerList": [
             {
                 "id": "1",
