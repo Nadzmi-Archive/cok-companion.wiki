@@ -1,20 +1,20 @@
 # v0.2
-- release/v0.2 (11/12/2021)
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/61
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/63
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/62
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/62
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/64
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/65
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/71
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/46
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/49
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/41
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/40
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/53
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/53
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/57
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/45
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/44
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/42
-    - https://github.com/Nadzmi-Mini-Project/cok-companion/issues/43
+## release/v0.2 (11/12/2021)
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/61
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/63
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/62
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/62
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/64
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/65
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/71
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/46
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/49
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/41
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/40
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/53
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/53
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/57
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/45
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/44
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/42
+- https://github.com/Nadzmi-Mini-Project/cok-companion/issues/43
