@@ -42,12 +42,21 @@
 ```json
 {
     "id": "...",
-    "type": "...",
+    "type": "...", // head, body, leg, arm
     "name": "...",
+    "imagePath": "...",
+    "costList": [ // based on resource schema
+        {
+            "id": "...",
+            "code": "...",
+            "name": "...",
+            "imagePath": "..."
+        }
+    ],
     "statList": [
         {
-            "code": "...",
-            "point": "..."
+            "code": "...", // stat code
+            "point": 1
         },
         ...
     ]
