@@ -18,3 +18,6 @@
 # v0.5
 1. Dice throwing functionality
 2. Card draw functionality
+
+# v0.6
+1. Story/scenario card info
