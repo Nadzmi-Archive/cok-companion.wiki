@@ -28,6 +28,16 @@
 }
 ```
 
+## Status Impairment Collection
+```json
+{
+    "id": "3",
+    "code": "curse",
+    "name": "Curse",
+    "imagePath": "/path/to/icon.png"
+}
+```
+
 ## Session Collection
 ```json
 [
@@ -53,7 +63,8 @@
                         "code": "stat-code",
                         "point": 1,
                         "value": 1
-                    }
+                    },
+                    ...
                 ],
                 "workerStatList": [
                     {
@@ -61,7 +72,8 @@
                         "code": "stat-code",
                         "point": 1,
                         "value": 1
-                    }
+                    },
+                    ...
                 ],
                 "workerList": [
                     {
@@ -77,26 +89,37 @@
                                 "imagePath": "/path/to/icon.png"
                             }
                         ]
-                    }
-                ]
-            }
+                    },
+                    ...
+                ],
+                "statusImpairmentList": [
+                    {
+                        "id": "1",
+                        "code": "poison-strong",
+                        "imagePath": "asset/icon/status-impairment/poison-strong.png"
+                    },
+                    ...
+                ],
+            },
+            ...
         ]
-    }
+    },
+    ...
 ]
 ```
 
-## Stat Config Collection (`TBD`)
+## Stat Config Collection
 ```json
 {
-   "id": "1",
    "code": "stat-code",
    "minimumPoint": 1,
    "maximumPoint": 10,
-   "progression": [
+   "progressionConfigList": [
       {
          "point": 1,
          "value": 1
-      }
+      },
+      ...
    ]
 }
 ```
@@ -241,6 +264,30 @@
         "code": "part",
         "name": "Item Part",
         "imagePath": "asset/icon/resource/part.png"
+    }
+]
+```
+
+## Status Impairment Collection
+```json
+[
+    {
+        "id": "1",
+        "code": "poison-strong",
+        "name": "Strong Poison",
+        "imagePath": "asset/icon/status-impairment/poison-strong.png"
+    },
+    {
+        "id": "2",
+        "code": "poison-weak",
+        "name": "Weak Poison",
+        "imagePath": "asset/icon/status-impairment/poison-weak.png"
+    },
+    {
+        "id": "3", // player can only have 1 curse at a time
+        "code": "curse",
+        "name": "Curse",
+        "imagePath": "asset/icon/status-impairment/curse.png"
     }
 ]
 ```
