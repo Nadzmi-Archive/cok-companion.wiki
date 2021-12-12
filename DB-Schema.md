@@ -38,6 +38,22 @@
 }
 ```
 
+## Equipment Collection
+```json
+{
+    "id": "...",
+    "type": "...",
+    "name": "...",
+    "statList": [
+        {
+            "code": "...",
+            "point": "..."
+        },
+        ...
+    ]
+}
+```
+
 ## Session Collection
 ```json
 [
